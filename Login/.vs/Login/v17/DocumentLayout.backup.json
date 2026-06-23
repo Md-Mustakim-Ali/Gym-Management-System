@@ -1,0 +1,355 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\Login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|d:\\c#\\login\\login\\formmanagetrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formmanagetrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formmanagetrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formmanagetrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formtrinergymmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formtrinergymmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formadminprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formadminprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formadminprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formadminprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formtrainerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formtrainerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formtrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formtrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formsellrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formsellrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formsell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formsell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formsell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formsell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\Login\\FormTrinerGymManagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:Login\\FormTrinerGymManagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formgymmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formgymmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formgymmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formgymmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\login\\formtrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:login\\formtrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|D:\\c#\\Login\\Login\\FormTrainerProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C522E0F6-2DA9-4C3A-A3F6-CA45477A5E29}|Login\\Login.csproj|solutionrelative:Login\\FormTrainerProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 304,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormTrinerGymManagement.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormTrinerGymManagement.cs",
+              "RelativeDocumentMoniker": "Login\\FormTrinerGymManagement.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormTrinerGymManagement.cs [Design]",
+              "RelativeToolTip": "Login\\FormTrinerGymManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T21:40:57.273Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormManageTrainer.cs",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormManageTrainer.cs",
+              "RelativeDocumentMoniker": "Login\\FormManageTrainer.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormManageTrainer.cs",
+              "RelativeToolTip": "Login\\FormManageTrainer.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAAAPoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T10:33:22.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormAdminProfile.cs",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormAdminProfile.cs",
+              "RelativeDocumentMoniker": "Login\\FormAdminProfile.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormAdminProfile.cs",
+              "RelativeToolTip": "Login\\FormAdminProfile.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T10:21:54.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormAdmin.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "Login\\FormAdmin.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormAdmin.cs [Design]",
+              "RelativeToolTip": "Login\\FormAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T08:51:07.665Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormAdminProfile.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormAdminProfile.cs",
+              "RelativeDocumentMoniker": "Login\\FormAdminProfile.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormAdminProfile.cs [Design]",
+              "RelativeToolTip": "Login\\FormAdminProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T09:11:50.597Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormAdmin.cs",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "Login\\FormAdmin.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormAdmin.cs",
+              "RelativeToolTip": "Login\\FormAdmin.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T08:51:09.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormManageTrainer.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormManageTrainer.cs",
+              "RelativeDocumentMoniker": "Login\\FormManageTrainer.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormManageTrainer.cs [Design]",
+              "RelativeToolTip": "Login\\FormManageTrainer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T10:03:31.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormLogin.cs",
+              "RelativeDocumentMoniker": "Login\\FormLogin.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormLogin.cs [Design]",
+              "RelativeToolTip": "Login\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T09:35:39.224Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormLogin.cs",
+              "RelativeDocumentMoniker": "Login\\FormLogin.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormLogin.cs",
+              "RelativeToolTip": "Login\\FormLogin.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T09:52:03.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormTrainerProfile.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormTrainerProfile.cs",
+              "RelativeDocumentMoniker": "Login\\FormTrainerProfile.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormTrainerProfile.cs [Design]",
+              "RelativeToolTip": "Login\\FormTrainerProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T18:03:43.256Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormTrainer.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormTrainer.cs",
+              "RelativeDocumentMoniker": "Login\\FormTrainer.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormTrainer.cs [Design]",
+              "RelativeToolTip": "Login\\FormTrainer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T08:50:55.948Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormSellRecord.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormSellRecord.cs",
+              "RelativeDocumentMoniker": "Login\\FormSellRecord.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormSellRecord.cs [Design]",
+              "RelativeToolTip": "Login\\FormSellRecord.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T09:14:29.986Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormSell.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormSell.cs",
+              "RelativeDocumentMoniker": "Login\\FormSell.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormSell.cs [Design]",
+              "RelativeToolTip": "Login\\FormSell.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T08:45:47.43Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormSell.cs",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormSell.cs",
+              "RelativeDocumentMoniker": "Login\\FormSell.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormSell.cs",
+              "RelativeToolTip": "Login\\FormSell.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAawK4AAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T08:46:20.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormTrinerGymManagement.cs",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormTrinerGymManagement.cs",
+              "RelativeDocumentMoniker": "Login\\FormTrinerGymManagement.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormTrinerGymManagement.cs",
+              "RelativeToolTip": "Login\\FormTrinerGymManagement.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAwwFYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T21:42:16.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormGymManagement.cs",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormGymManagement.cs",
+              "RelativeDocumentMoniker": "Login\\FormGymManagement.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormGymManagement.cs",
+              "RelativeToolTip": "Login\\FormGymManagement.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAADwv2sAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T09:56:25.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormGymManagement.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormGymManagement.cs",
+              "RelativeDocumentMoniker": "Login\\FormGymManagement.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormGymManagement.cs [Design]",
+              "RelativeToolTip": "Login\\FormGymManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T08:59:00.727Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormTrainer.cs",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormTrainer.cs",
+              "RelativeDocumentMoniker": "Login\\FormTrainer.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormTrainer.cs",
+              "RelativeToolTip": "Login\\FormTrainer.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T08:50:57.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormTrainerProfile.cs",
+              "DocumentMoniker": "D:\\c#\\Login\\Login\\FormTrainerProfile.cs",
+              "RelativeDocumentMoniker": "Login\\FormTrainerProfile.cs",
+              "ToolTip": "D:\\c#\\Login\\Login\\FormTrainerProfile.cs",
+              "RelativeToolTip": "Login\\FormTrainerProfile.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAuwIoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T18:06:31.105Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 88,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
