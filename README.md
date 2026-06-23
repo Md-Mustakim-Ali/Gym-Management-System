@@ -6,7 +6,6 @@ A desktop-based Gym Management System developed using **C# Windows Forms** and *
 
 The Gym Management System is designed to automate daily gym operations through a user-friendly interface and a centralized database. The system supports role-based access for Administrators and Trainers, enabling efficient management of gym facilities, membership packages, schedules, trainer information, and transaction records.
 
-This project was developed as part of the Object-Oriented Programming 2 course at AIUB and demonstrates the implementation of OOP principles, GUI development, and database integration.
 
 ## ✨ Features
 
@@ -62,15 +61,6 @@ The system uses SQL Server with multiple tables, including:
 - Track sales and transactions efficiently
 - Provide a secure role-based management system
 
-## 📸 Screenshots
-
-Add your project screenshots here:
-
-- Login Page
-- Admin Dashboard
-- Trainer Dashboard
-- Gym Package Management
-- Sales Record Management
 
 ## 👨‍💻 Contributors
 
@@ -78,7 +68,5 @@ Add your project screenshots here:
 - SK Asif Ahmed Prethibi
 - Fahim Chowdhury
 - Rajbir Acharjee
-
-## 📄 License
 
 This project is developed for academic and educational purposes.
